@@ -1,0 +1,29 @@
+{
+  "name": "foxglove",
+  "version": "0.2.0",
+  "description": "Let Claude Code control your real Firefox: an MCP server plus a Firefox extension.",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "node server.js",
+    "dev": "web-ext run --source-dir extension",
+    "build": "web-ext build --source-dir extension --overwrite-dest",
+    "sign": "node --env-file=.env node_modules/web-ext/bin/web-ext.js sign --source-dir extension --channel=unlisted",
+    "lint": "web-ext lint --source-dir extension"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ws": "^8.23.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "web-ext": "^10.10.0"
+  },
+  "type": "module",
+  "bin": {
+    "foxglove": "server.js"
+  }
+}
