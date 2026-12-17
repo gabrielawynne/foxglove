@@ -7,6 +7,8 @@
 **Let Claude control your real Firefox.**
 Your tabs, your logins, your browser. An MCP server plus a Firefox extension.
 
+[**System design**](DESIGN.md) · [Install](#install) · [Tools](#tools) · [Security](#security) · [MIT license](LICENSE)
+
 </div>
 
 Foxglove is a Firefox counterpart to Claude in Chrome. Claude Code (or any MCP client) can open tabs, read pages, click, type, upload files, read the console and network log, and take screenshots, in the Firefox you already use.
